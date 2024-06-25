@@ -1,1 +1,1 @@
-[toc]
+&#x1F449; click the links in right bar
