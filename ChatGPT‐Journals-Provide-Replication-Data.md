@@ -15,6 +15,16 @@
    [Google](<https://scholar.google.com/scholar?q=Do economists replicate>). 
    [-Replication-]()  
 ```
+> Note: (这不是提示词)  
+> 我提供的参考文献格式，是用我编写的 [`getiref` 命令](https://www.lianxh.cn/details/1382.html) 自动生成的。安装和使用方法如下：
+```stata
+ssc install cnssc, replace
+cnssc install getiref, replace
+
+getiref 10.1016/j.jebo.2023.05.009, md
+```
+
+
 
 ## Prompt:
 还有吗？你好像漏掉了很多重要的期刊。另外，提供「参考文献」时，最好是近五年发表的论文
