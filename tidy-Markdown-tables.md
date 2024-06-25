@@ -33,6 +33,7 @@
 
 #### ChatGPT 回答 1：
 
+```Markdown 
 可以将这个表格转换成宽表格式，共四列：
 
 | Abbreviation | Command     | Abbreviation | Command     |
@@ -48,7 +49,9 @@
 | `prog`       | `program`   | `hist`       | `histogram` |
 
 这样表格就被整理成了四列宽表。
+```
 
+&emsp;
 
 >### 提示词 2：
 
